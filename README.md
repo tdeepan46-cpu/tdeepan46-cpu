@@ -41,5 +41,5 @@ Implemented AWS-based disaster recovery architecture for WordPress hosting.
 
 ## Contact
 
-* Email: [your-email@gmail.com](mailto:your-email@gmail.com)
+* Email: [tdeepan46@gmail.com](mailto:your-email@gmail.com)
 * Chennai, India
