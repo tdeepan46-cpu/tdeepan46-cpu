@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Deepan 👋
 
-<!--
-**tdeepan46-cpu/tdeepan46-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## DevOps & Cloud Enthusiast
 
-Here are some ideas to get you started:
+Passionate about AWS, Linux, DevOps, and Cloud Infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills
+
+* AWS
+* Linux
+* Bash Scripting
+* Git & GitHub
+* WordPress Hosting
+* Disaster Recovery
+* Python Basics
+
+---
+
+## Projects
+
+### HireAI Resume Agent
+
+AI-powered recruitment and resume analysis project.
+
+### AWS Disaster Recovery WordPress
+
+Implemented AWS-based disaster recovery architecture for WordPress hosting.
+
+---
+
+## Currently Learning
+
+* Docker
+* Kubernetes
+* Terraform
+* CI/CD Pipelines
+
+---
+
+## Contact
+
+* Email: [your-email@gmail.com](mailto:your-email@gmail.com)
+* Chennai, India
